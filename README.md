@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hey, I'm Julien Zghendi</h1>
 
 <p align="center">
-  <strong>Security Researcher · Bug Bounty Hunter</strong>
+  <strong>Security Researcher · Bug Bounty Hunter · CVE Researcher</strong>
 </p>
 
 <p align="center">
@@ -56,6 +56,12 @@ I am particularly interested in **web application security, vulnerability resear
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
 </p>
+
+---
+
+## 🧬 CVE Research
+
+- [CVE-2026-142093](https://github.com/julien-zgh/CVE-Disclosures/tree/main/CVE-2026/CVE-2026-142093)
 
 ---
 
@@ -140,6 +146,9 @@ I enjoy working at the intersection of **software engineering and offensive secu
                            │
                     Vulnerability
                        Analysis
+                           │
+                           ▼
+                    CVE Research
                            │
                            ▼
                  Responsible Disclosure
