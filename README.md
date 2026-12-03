@@ -59,7 +59,7 @@ I am particularly interested in **web application security, vulnerability resear
 
 ---
 
-## 🧬 CVE Research
+## 🔍 CVE Research
 
 - [CVE-2026-142093](https://github.com/julien-zgh/CVE-Disclosures/tree/main/CVE-2026/CVE-2026-142093)
 
