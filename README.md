@@ -88,7 +88,7 @@ My security research has resulted in recognition from organizations through thei
 </p>
 
 <p align="center">
-    <strong>🏆 NASA VDP Hall of Fame · 🏆 Bureau of Land Management VDP Hall of Fame · 🏆 Dell Technologies Hall of Fame</strong>
+    <strong>🏆 NASA VDP Hall of Fame · 🏆 Bendigo Bank VDP Hall of Fame · 🏆 Bureau of Land Management VDP Hall of Fame · 🏆 Dell Technologies Hall of Fame</strong>
 </p>
 
 <p align="center">
