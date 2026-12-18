@@ -61,6 +61,8 @@ I am particularly interested in **web application security, vulnerability resear
 
 ## 🔍 CVE Research
 
+- [CVE-2026-155667](https://github.com/julien-zgh/CVE-Disclosures/tree/main/CVE-2026/CVE-2026-155667)
+- [CVE-2026-155666](https://github.com/julien-zgh/CVE-Disclosures/tree/main/CVE-2026/CVE-2026-155666)
 - [CVE-2026-142093](https://github.com/julien-zgh/CVE-Disclosures/tree/main/CVE-2026/CVE-2026-142093)
 
 ---
